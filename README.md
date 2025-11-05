@@ -1,5 +1,6 @@
 # PROYECT-1
 Investigacion  CON PERPLEXITY
+necesito ayuda para investigar la educación de preceptor en la republica argentina, específicamente en la provincia de misiones. Dentro de que rama de la educación técnica se encuentra,  cual es el encuadre oficial, que se espera del perfil,hasta que edad es posible estudiar esta profesión, cuales son las necesidades actuales. Recuerda que actualmente se están preparando preceptores sin requerimiento de titulo docente.
 [[https://www.perplexity.ai/search/necesito-ayuda-para-investigar-vjhxtYZGQNeAVGPV.UhKUg]
 En la provincia de Misiones, Argentina, la formación y ejercicio del preceptor se encuentra regulado a nivel jurisdiccional, mayormente bajo la modalidad de tecnicatura superior, y con adaptaciones recientes en cuanto a los requisitos formales, perfil, y necesidades del sector educativo.
 
